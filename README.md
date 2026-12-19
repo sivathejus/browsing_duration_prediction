@@ -20,8 +20,11 @@ Link to Original Source: https://archive.ics.uci.edu/dataset/468/online+shoppers
 
 # 4. Models Used
 Random Forest Regressor
+
 Gradient Boosting Regressor
+
 AdaBoost Regressor
+
 Hist Gradient Boosting Regressor
 
 # 5. Key Results
